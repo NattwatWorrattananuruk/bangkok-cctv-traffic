@@ -1,0 +1,16 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# data: ~3.3 GB, rebuilt by `python run_pipeline.py --download`
+data/*
+!data/validation/
+data/validation/results.csv
+
+# model weights (ultralytics downloads them automatically)
+*.pt
+
+# course handout
+2110403_2026s1_Project_CEDT.txt

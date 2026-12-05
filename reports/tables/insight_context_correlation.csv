@@ -1,0 +1,9 @@
+,spearman_rho
+max_lanes,0.139
+n_school,-0.179
+n_mall,0.118
+n_market,-0.044
+n_hospital,0.237
+n_rail_station,0.077
+n_bus_stop,-0.146
+traffy_traffic_500m,0.191

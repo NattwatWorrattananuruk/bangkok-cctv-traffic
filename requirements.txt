@@ -1,0 +1,14 @@
+pandas
+numpy
+pillow
+duckdb
+gdown        # src/download.py
+ultralytics  # src/detect.py, src/validate.py
+scikit-learn # src/analysis.py
+statsmodels  # src/analysis.py
+matplotlib
+# GPU PyTorch (install BEFORE ultralytics, otherwise you get the CPU build):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+streamlit    # dashboard/app.py
+plotly
+scipy        # src/parked.py

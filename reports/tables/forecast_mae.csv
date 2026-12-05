@@ -1,0 +1,4 @@
+model,mae,n_test
+persistence (last hour),1.639,2885
+camera x hour mean,1.663,2885
+HistGradientBoosting,1.579,2885
