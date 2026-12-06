@@ -88,6 +88,8 @@ python -m venv .venv
 # ถ้ามี NVIDIA GPU ให้ลง PyTorch แบบ CUDA ก่อน (ไม่งั้น ultralytics จะลงแบบ CPU):
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
 pip install -r requirements.txt
+# ถ้าเป็น GPU ของ AMD/Intel บน Windows (ใช้ DirectML) ให้ลงเพิ่ม:
+pip install onnx onnxslim onnxruntime-directml
 ```
 
 ### 2. รัน pipeline
@@ -103,7 +105,7 @@ python run_pipeline.py --only scrape_osm  # รันขั้นเดียว
 | ขั้น | สคริปต์ | หมายเหตุ |
 |---|---|---|
 | `ingest`, `clean` | `src/ingest.py`, `src/clean.py` | |
-| `detect` | `src/detect.py` | ~30 นาทีบน RTX 3050 ถ้าหยุดกลางทางจะรันต่อจากที่ค้างได้ |
+| `detect` | `src/detect.py` | ~30 นาทีบน RTX 3050 ถ้าหยุดกลางทางจะรันต่อจากที่ค้างได้ / GPU ของ AMD หรือ Intel: รัน `python src/detect.py --device dml` เอง (~20 นาทีบน RX 6700 XT) แล้วต่อด้วย `python run_pipeline.py --from parked` |
 | `parked` | `src/parked.py` | ~2.5 นาที |
 | `scrape_weather`, `scrape_traffy`, `scrape_osm` | `src/scrape/*.py` | ต้องต่ออินเทอร์เน็ต |
 | `integrate`, `analysis`, `insights` | `src/integrate.py`, `src/analysis.py`, `src/insights.py` | รวมกันไม่ถึง 1 นาที |

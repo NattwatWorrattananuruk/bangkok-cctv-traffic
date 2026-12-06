@@ -4,6 +4,7 @@ Usage:
     python src/detect.py                  # all kept images (resumes if interrupted)
     python src/detect.py --limit 200      # quick test on the first 200
     python src/detect.py --model yolo11m.pt
+    python src/detect.py --device dml     # AMD / Intel GPU on Windows (DirectML), see load_dml
 
 Input : data/interim/images_clean.csv (keep == True)
 Output: data/interim/boxes_<model>.csv  one row per detected box (for ROI work later)
@@ -16,6 +17,7 @@ congestion_idx = total vehicle box area / image area (clipped to 1). Rough, but 
 weights a bus more than a motorcycle, which a plain count doesn't.
 """
 import argparse
+import os
 from pathlib import Path
 
 import numpy as np
@@ -61,6 +63,28 @@ def summarise(r, image_id: int) -> tuple[dict, list[dict]]:
     return row, boxes
 
 
+def load_dml(weights: str, imgsz: int):
+    """YOLO on ONNX Runtime + DirectML, for GPUs that PyTorch can't use on Windows (AMD, Intel).
+
+    Ultralytics has no DirectML option: for an ONNX model it picks CUDA, CoreML or Windows ML
+    and otherwise falls back to CPU. So we export to ONNX once and pin the providers of the
+    ONNX Runtime session ourselves. Counts match the PyTorch CPU run exactly (checked on 512 images).
+    """
+    import onnxruntime as ort
+    from ultralytics import YOLO
+
+    if "DmlExecutionProvider" not in ort.get_available_providers():
+        raise SystemExit("DirectML not available. Run: pip uninstall -y onnxruntime && "
+                         "pip install onnx onnxslim onnxruntime-directml")
+    onnx = Path(weights).with_suffix(".onnx")
+    if not onnx.exists():
+        onnx = Path(YOLO(weights).export(format="onnx", imgsz=imgsz, dynamic=True, simplify=True))
+    session = ort.InferenceSession
+    ort.InferenceSession = lambda path, sess_options=None, providers=None, **kw: session(
+        path, sess_options, providers=["DmlExecutionProvider", "CPUExecutionProvider"], **kw)
+    return YOLO(str(onnx), task="detect")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="yolo26m.pt")
@@ -69,8 +93,13 @@ def main():
     ap.add_argument("--batch", type=int, default=8)  # fastest on RTX 3050 4 GB (fp32)
     ap.add_argument("--limit", type=int)
     ap.add_argument("--samples", type=int, default=40, help="annotated images to save")
+    ap.add_argument("--device", choices=["auto", "cpu", "cuda", "dml"], default="auto",
+                    help="auto = CUDA if available, else CPU; dml = DirectML (AMD/Intel GPU on Windows)")
     args = ap.parse_args()
 
+    if args.device == "dml":
+        # ultralytics would otherwise install the CPU-only 'onnxruntime' over onnxruntime-directml
+        os.environ["YOLO_AUTOINSTALL"] = "false"
     import torch
     from ultralytics import YOLO
 
@@ -92,9 +121,14 @@ def main():
     SAMPLES.mkdir(parents=True, exist_ok=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
 
-    model = YOLO(args.model)
-    device = 0 if torch.cuda.is_available() else "cpu"
-    print(f"model={args.model} device={device}")
+    if args.device == "cuda" and not torch.cuda.is_available():
+        raise SystemExit("--device cuda: no CUDA GPU found (AMD/Intel on Windows: use --device dml)")
+    if args.device == "dml":
+        model, device = load_dml(args.model, args.imgsz), "cpu"  # "cpu" = host arrays; DirectML runs the model
+    else:
+        model = YOLO(args.model)
+        device = 0 if args.device != "cpu" and torch.cuda.is_available() else "cpu"
+    print(f"model={args.model} device={args.device if args.device == 'dml' else device}")
 
     for start in range(0, len(todo), CHUNK):
         chunk = todo.iloc[start:start + CHUNK]
