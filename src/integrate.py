@@ -17,6 +17,8 @@ Output: data/warehouse.duckdb
 
 Join key between images and hourly sources: (camera_id, hour_ts) where
 hour_ts = captured_at floored to the hour, all in local Bangkok time.
+Exception: precipitation is joined at hour_ts + 1h (Open-Meteo stamps each hour's rain
+total at the END of the hour).
 """
 from pathlib import Path
 
@@ -69,13 +71,8 @@ def build_dim_camera(info, osm, imgs, traffy) -> pd.DataFrame:
                                "latitude": "lat", "longitude": "lon"}).drop(columns=["ip_address"])
     cam = cam.merge(osm, on="camera_id", how="left")
 
-    # district: most common district among Traffy complaints within 1 km (no admin
-    # boundary file needed; every camera has hundreds of complaints around it)
+    # district comes from OSM admin boundaries (src/scrape/osm.py, Nominatim)
     d = metres_matrix(cam.lat.values, cam.lon.values, traffy.lat.values, traffy.lon.values)
-    cam["district"] = [traffy.district[row <= 1000].mode().iloc[0]
-                       if (row <= 1000).any() and traffy.district[row <= 1000].notna().any()
-                       else None for row in d]
-
     near = d <= NEAR_M
     cam["traffy_500m"] = near.sum(axis=1)
     for cat in ["traffic", "road", "flood"]:
@@ -146,7 +143,7 @@ def main():
         )
         SELECT img.*,
                t.date, t.hour, t.weekday, t.day_name, t.is_weekend, t.is_rush_hour,
-               w.precipitation, w.is_rain, w.temperature, w.humidity, w.cloud_cover, w.wind_speed,
+               p.precipitation, p.is_rain, w.temperature, w.humidity, w.cloud_cover, w.wind_speed,
                a.pm2_5, a.pm10, a.no2, a.co,
                coalesce(tr.traffy_reports, 0) AS traffy_reports,
                c.name_en, c.district, c.road_class, c.max_lanes, c.lat, c.lon
@@ -154,6 +151,10 @@ def main():
         JOIN dim_time    t USING (hour_ts)
         JOIN dim_camera  c USING (camera_id)
         LEFT JOIN fact_weather w USING (camera_id, hour_ts)
+        -- Open-Meteo precipitation at T is the total for (T-1h, T], so frames taken in
+        -- hour H..H+59 get the value stamped H+1. Other weather fields are instantaneous.
+        LEFT JOIN fact_weather p
+               ON p.camera_id = img.camera_id AND p.hour_ts = img.hour_ts + INTERVAL 1 HOUR
         LEFT JOIN fact_air     a USING (camera_id, hour_ts)
         LEFT JOIN tr             USING (camera_id, hour_ts)
         ORDER BY camera_id, hour_ts

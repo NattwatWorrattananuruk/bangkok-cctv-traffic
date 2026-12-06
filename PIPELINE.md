@@ -30,7 +30,7 @@
 >   City map (เลือกวัน/ชั่วโมงได้), Camera detail (กราฟรายกล้อง + ภาพจริงพร้อมกรอบ YOLO รถจอดเป็นกรอบสีเทา), Patterns (heatmap, cluster),
 >   Weather & air (ผลของฝน/เสาร์อาทิตย์, PM2.5), Anomalies (ตารางชั่วโมงผิดปกติ + แผนที่ Traffy)
 >   - แผนที่วาดถนนจาก OSM ที่ scrape มาเอง ไม่ต้องใช้ tile ออนไลน์ เปิดแบบออฟไลน์ได้
-> - Insights เสร็จแล้ว: [`reports/INSIGHTS.md`](reports/INSIGHTS.md) มี 8 ข้อพร้อมหลักฐาน ข้อจำกัด และลำดับสไลด์ที่แนะนำ
+> - Insights เสร็จแล้ว: [`reports/INSIGHTS.md`](reports/INSIGHTS.md) มี 11 ข้อพร้อมหลักฐาน ข้อจำกัด และสิ่งที่แนะนำให้ทำต่อ
 >   (กราฟและตารางประกอบสร้างจาก `src/insights.py` ไฟล์ชื่อ `insight_*`)
 > - ข้อ 9: รันทั้ง pipeline ได้ด้วยคำสั่งเดียว `python run_pipeline.py` (เริ่มต่อจาก step ไหนก็ได้ด้วย `--from <step>`)
 

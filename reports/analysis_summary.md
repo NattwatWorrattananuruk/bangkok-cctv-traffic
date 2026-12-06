@@ -3,29 +3,31 @@ _Counts = YOLO26m detections, not yet validated against hand counts; night count
 
 ## 1. EDA
 - camera-hours: 10,584, cameras: 100, mean vehicles per frame: 6.81
-- collection gaps hidden from the heatmap (<50 cameras): Mon 21:00 (43 cams), Thu 6:00 (2 cams), Thu 7:00 (2 cams), Fri 21:00 (44 cams)
+- collection gaps hidden from the heatmap: Mon 21:00 (43 cams, 1.0 frames/cam), Thu 6:00 (2 cams, 1.0 frames/cam), Thu 7:00 (2 cams, 1.0 frames/cam), Thu 8:00 (98 cams, 1.0 frames/cam), Fri 21:00 (44 cams, 1.0 frames/cam)
 - weekday peak at 17:00 (8.8), weekend peak at 12:00 (7.9)
 - busiest: Traffic Lights near Soi Rajavithi  6 on  (15.5); Footbridge near Soi Rang Nam on Phayatha (14.9); Central barrier near the police box on R (13.2)
 - by road class: motorway 9.6, primary 7.2, trunk 6.4, secondary 5.9, tertiary 4.5
 
 ## 2. Camera clustering (weekday hourly shape)
-- k=2 (silhouette 0.28; tried 2-6: 2:0.28, 3:0.16, 4:0.17, 5:0.17, 6:0.18)
+- k=2 (silhouette 0.28; tried 2-6: 2:0.28, 3:0.16, 4:0.17, 5:0.16, 6:0.18)
 - cluster 0 'morning peak': 72 cameras, mean 7.1 veh, roads {'primary': 41, 'secondary': 25, 'motorway': 4, 'trunk': 1, 'tertiary': 1}
 - cluster 1 'evening peak': 28 cameras, mean 6.0 veh, roads {'primary': 15, 'secondary': 7, 'tertiary': 3, 'motorway': 2, 'trunk': 1}
 
-## 3. Rain and weekend effects (fixed-effects OLS, SE clustered by camera)
-- rain    [all hours]: -0.08 veh/frame (-1.2%), 95% CI [-0.16, +0.00], p=0.061
-- weekend [all hours]: -1.38 veh/frame (-20.2%), 95% CI [-1.55, -1.20], p=0.000
-- rain    [daytime only]: -0.05 veh/frame (-0.7%), 95% CI [-0.14, +0.03], p=0.219
-- weekend [daytime only]: -1.46 veh/frame (-19.5%), 95% CI [-1.64, -1.27], p=0.000
+## 3. Rain and weekend effects (fixed-effects OLS, SE clustered by camera x hour_ts)
+- rain    [all hours]: -0.15 veh/frame (-2.2%), 95% CI [-0.43, +0.14], p=0.309
+- weekend [all hours]: -1.37 veh/frame (-20.2%), 95% CI [-1.73, -1.02], p=0.000
+- rain    [daytime only]: -0.14 veh/frame (-1.9%), 95% CI [-0.44, +0.16], p=0.355
+- weekend [daytime only]: -1.45 veh/frame (-19.4%), 95% CI [-1.86, -1.04], p=0.000
+- weekend, day-level exact permutation test (09:00-20:00, 21 day splits): -14.6% vs weekdays, one-sided p=0.048 (smallest possible 0.048). Use this p for the weekend: the OLS p treats hours of the same day as independent
 - weekend gap is largest at 6:00 (-47%), smallest at 12:00 (+1%)
 
-## 4. Anomalies (robust z vs camera x day-type x hour)
-- flagged 186 high and 148 low camera-hours out of 10,584 (3.2%)
-- high  :   186 hours, Traffy report within 500 m in 7.5%, raining 14.0%
-- low   :   148 hours, Traffy report within 500 m in 5.4%, raining 14.2%
-- normal: 10250 hours, Traffy report within 500 m in 7.4%, raining 19.6%
-- top high anomalies: In front of The Bank of Thaila Thu 27 08:00 (14 vs 6); Vajira Intersection Fri 28 14:00 (9 vs 3); Central barrier near the polic Thu 27 08:00 (26 vs 16)
+## 4. Anomalies (robust z vs camera x day-type x hour, camera-hours with >= 4 frames)
+- skipped 473 camera-hours with fewer than 4 frames (21:00 and collection gaps): one frame is too noisy to call an hour unusual
+- flagged 154 high and 117 low camera-hours out of 10,111 (2.7%)
+- high  :   154 hours, Traffy report within 500 m in 5.8%, raining 16.9%
+- low   :   117 hours, Traffy report within 500 m in 3.4%, raining 11.1%
+- normal:  9840 hours, Traffy report within 500 m in 7.5%, raining 19.0%
+- top high anomalies: Vajira Intersection Fri 28 14:00 (9 vs 3); Vajira Intersection Fri 28 19:00 (7 vs 2); Vajira Intersection Fri 28 16:00 (10 vs 4)
 
 ## 5. Traffic vs PM2.5 (city-wide hourly, CAMS model)
 - pm2_5 vs vehicles lag 0 h: r=-0.23 (after removing hour-of-day cycle -0.05)
@@ -40,4 +42,4 @@ _Counts = YOLO26m detections, not yet validated against hand counts; night count
 ## 6. Next-hour forecast (HistGradientBoosting)
 - persistence (last hour): MAE 1.64 veh/frame (test 30-31 Aug, n=2,885)
 - camera x hour mean: MAE 1.66 veh/frame (test 30-31 Aug, n=2,885)
-- HistGradientBoosting: MAE 1.58 veh/frame (test 30-31 Aug, n=2,885)
+- HistGradientBoosting: MAE 1.61 veh/frame (test 30-31 Aug, n=2,885)

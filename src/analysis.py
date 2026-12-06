@@ -11,8 +11,11 @@ Analyses
     1. EDA            day x hour heatmap, weekday vs weekend profile, busiest cameras, road class
     2. Clustering     KMeans on each camera's weekday hourly *shape* (z-scored profile)
     3. Effects        fixed-effects OLS: vehicles ~ rain + weekend + camera FE + hour FE,
-                      SEs clustered by camera; repeated on daytime-only as a robustness check
+                      SEs clustered two-way (camera x hour_ts); repeated on daytime-only.
+                      Weekend is constant within a day and there is one Saturday and one
+                      Sunday, so its p-value comes from an exact day-level permutation test
     4. Anomalies      robust z-score vs the camera's usual level for that hour/day-type,
+                      on camera-hours with >= 4 frames;
                       then: are Traffy complaints more common in anomalous hours?
     5. PM2.5          city-wide hourly traffic vs CAMS PM2.5, lags 0-3 h
     6. Forecast       next-hour vehicles per camera (HistGradientBoosting) vs naive baselines,
@@ -21,6 +24,7 @@ Analyses
 Caveats baked into the summary: counts are YOLO26m on 352x288 frames, not yet validated
 by hand counts; night counts are probably undercounts; PM2.5 is modelled (CAMS), not measured.
 """
+import itertools
 from pathlib import Path
 
 import duckdb
@@ -52,6 +56,7 @@ plt.rcParams.update({
     "xtick.color": INK2, "ytick.color": INK2, "lines.linewidth": 2,
     "legend.frameon": False,
 })
+MIN_IMAGES = 4  # camera-hours with fewer frames are too noisy for anomaly z-scores
 DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 summary: list[str] = []
 
@@ -86,14 +91,20 @@ def eda(ch):
     # day x hour heatmap (city-wide mean)
     hm = ch.pivot_table(index="day_name", columns="hour", values="vehicles", aggfunc="mean")
     hm = hm.reindex([d for d in DAYS if d in hm.index])
-    # hide cells where collection was down (e.g. Thu 27 Aug 06:00: 2 cameras, frozen frames)
+    # hide cells where collection was down: Thu 27 Aug 06:00-08:49 had 3 cameras, and its
+    # 08:00 cell has every camera but only from the 08:50 round. A cell is a gap when <50
+    # cameras reported or frames per camera are under half that hour's usual (relative,
+    # because 21:00 always has a single frame)
     ncam = ch.pivot_table(index="day_name", columns="hour", values="camera_id", aggfunc="nunique")
     ncam = ncam.reindex(hm.index)
-    gaps = [f"{d[:3]} {h}:00 ({int(ncam.loc[d, h])} cams)" for d in hm.index for h in hm.columns
-            if ncam.loc[d, h] < 50]
-    hm = hm.where(ncam >= 50)
+    nimg = ch.pivot_table(index="day_name", columns="hour", values="n_images", aggfunc="mean")
+    nimg = nimg.reindex(hm.index)
+    ok = (ncam >= 50) & (nimg >= 0.5 * nimg.median())
+    gaps = [f"{d[:3]} {h}:00 ({int(ncam.loc[d, h])} cams, {nimg.loc[d, h]:.1f} frames/cam)"
+            for d in hm.index for h in hm.columns if not ok.loc[d, h]]
+    hm = hm.where(ok)
     if gaps:
-        say(f"- collection gaps hidden from the heatmap (<50 cameras): {', '.join(gaps)}")
+        say(f"- collection gaps hidden from the heatmap: {', '.join(gaps)}")
     fig, ax = plt.subplots(figsize=(9, 3.4))
     cmap = matplotlib.colormaps["Blues"].copy()
     cmap.set_bad("#e4e3df")
@@ -215,14 +226,36 @@ def clustering(ch, cam):
 
 
 # ------------------------------------------------------------ 3. effects
+def weekend_day_perm(ch: pd.DataFrame, hours=range(9, 21)) -> tuple[float, float, int]:
+    """Exact permutation test with the DAY as the unit.
+
+    Uses (camera, hour) cells observed on every day, so each day is the mean of the same
+    cells. Statistic: mean of the weekend days / mean of the other days - 1. The p-value is
+    one-sided (weekend lower) over every way of picking that many days out of the week.
+    """
+    sub = ch[ch.hour.isin(hours)]
+    days = sorted(sub.date.unique())
+    cnt = sub.groupby(["camera_id", "hour"]).date.nunique()
+    keep = cnt[cnt == len(days)].index
+    dm = sub.set_index(["camera_id", "hour"]).loc[keep].groupby("date").vehicles.mean()
+    we = sorted(sub.loc[sub.is_weekend, "date"].unique())
+    obs = dm[we].mean() / dm.drop(we).mean() - 1
+    perms = [dm[list(c)].mean() / dm.drop(list(c)).mean() - 1
+             for c in itertools.combinations(days, len(we))]
+    return obs, float(np.mean(np.array(perms) <= obs + 1e-12)), len(perms)
+
+
 def effects(ch):
-    say("\n## 3. Rain and weekend effects (fixed-effects OLS, SE clustered by camera)")
+    say("\n## 3. Rain and weekend effects (fixed-effects OLS, SE clustered by camera x hour_ts)")
     d = ch.assign(rain=ch.is_rain.astype(int), weekend=ch.is_weekend.astype(int))
     rows = []
     for label, sub in [("all hours", d), ("daytime only", d[~d.is_night])]:
+        # two-way: cameras share the same hour (rain comes from 9 grid cells city-wide)
+        groups = np.column_stack([sub.camera_id.astype("category").cat.codes,
+                                  sub.hour_ts.astype("category").cat.codes])
         for y in ["vehicles", "congestion"]:
             m = smf.ols(f"{y} ~ rain + weekend + C(camera_id) + C(hour)", data=sub).fit(
-                cov_type="cluster", cov_kwds={"groups": sub.camera_id.astype("category").cat.codes})
+                cov_type="cluster", cov_kwds={"groups": groups})
             base = sub[y].mean()
             for term in ["rain", "weekend"]:
                 lo, hi = m.conf_int().loc[term]
@@ -230,10 +263,15 @@ def effects(ch):
                              "ci_low": lo, "ci_high": hi, "p": m.pvalues[term],
                              "pct_of_mean": 100 * m.params[term] / base, "n": int(m.nobs)})
     res = pd.DataFrame(rows)
+    ratio, p_day, n_perm = weekend_day_perm(ch)
+    res["p_day_perm"] = np.where(res.term == "weekend", p_day, np.nan)
     res.round(4).to_csv(TAB / "effects_fe_ols.csv", index=False)
     for r in res[res.outcome == "vehicles"].itertuples():
         say(f"- {r.term:7s} [{r.sample}]: {r.coef:+.2f} veh/frame ({r.pct_of_mean:+.1f}%), "
             f"95% CI [{r.ci_low:+.2f}, {r.ci_high:+.2f}], p={r.p:.3f}")
+    say(f"- weekend, day-level exact permutation test (09:00-20:00, {n_perm} day splits): "
+        f"{ratio:+.1%} vs weekdays, one-sided p={p_day:.3f} (smallest possible {1 / n_perm:.3f}). "
+        "Use this p for the weekend: the OLS p treats hours of the same day as independent")
 
     # weekend gap by hour
     gap = d.groupby(["hour", "weekend"]).vehicles.mean().unstack()
@@ -257,8 +295,10 @@ def effects(ch):
 
 # ---------------------------------------------------------- 4. anomalies
 def anomalies(ch):
-    say("\n## 4. Anomalies (robust z vs camera x day-type x hour)")
-    d = ch.copy()
+    say(f"\n## 4. Anomalies (robust z vs camera x day-type x hour, camera-hours with >= {MIN_IMAGES} frames)")
+    d = ch[ch.n_images >= MIN_IMAGES].copy()
+    say(f"- skipped {len(ch) - len(d):,} camera-hours with fewer than {MIN_IMAGES} frames "
+        "(21:00 and collection gaps): one frame is too noisy to call an hour unusual")
     key = ["camera_id", "is_weekend", "hour"]
     med = d.groupby(key).vehicles.transform("median")
     # spread per camera (pooled over hours) — per-cell MAD with 2-5 points is too noisy
