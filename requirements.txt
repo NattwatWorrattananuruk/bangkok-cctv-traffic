@@ -9,6 +9,8 @@ statsmodels  # src/analysis.py
 matplotlib
 # GPU PyTorch (install BEFORE ultralytics, otherwise you get the CPU build):
 #   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# AMD / Intel GPU on Windows (DirectML, for `python src/detect.py --device dml`):
+#   pip install onnx onnxslim onnxruntime-directml
 streamlit    # dashboard/app.py
 plotly
 scipy        # src/parked.py

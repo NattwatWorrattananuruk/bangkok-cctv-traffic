@@ -11,6 +11,7 @@ data/validation/results.csv
 
 # model weights (ultralytics downloads them automatically)
 *.pt
+*.onnx
 
 # course handout
 2110403_2026s1_Project_CEDT.txt
