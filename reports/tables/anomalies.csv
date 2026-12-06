@@ -1,335 +1,272 @@
 ﻿camera_id,name_en,hour_ts,vehicles,expected,z,anomaly,is_rain,precipitation,traffy_reports,n_images
-1361,In front of The Bank of Thailand: BOT on Sam Sen Road,2026-08-27 08:00:00,14.0,6.17,9.06,high,True,1.1,0,1
-556,Vajira Intersection,2026-08-28 14:00:00,8.83,2.67,8.61,high,False,0.8,0,6
-124,Central barrier near the police box on Ratchadaphisek Road,2026-08-27 08:00:00,26.0,15.67,8.36,high,False,0.3,0,1
-123,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 21:00:00,9.0,4.0,8.09,high,False,0.4,0,1
-211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-28 21:00:00,12.0,6.0,8.09,high,False,0.1,0,1
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 11:00:00,9.67,5.0,8.04,high,False,0.1,0,6
-556,Vajira Intersection,2026-08-28 19:00:00,7.33,1.67,7.91,high,False,0.0,0,6
-556,Vajira Intersection,2026-08-28 15:00:00,9.83,4.5,7.44,high,True,2.6,0,6
-556,Vajira Intersection,2026-08-28 16:00:00,9.83,4.5,7.44,high,False,0.6,0,6
-170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-31 17:00:00,7.33,3.67,7.42,high,False,0.5,0,6
-619,Pathum Wan  Intersection,2026-08-31 19:00:00,6.17,2.67,7.08,high,False,0.5,0,6
-177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-26 21:00:00,10.0,4.0,6.94,high,False,0.1,0,1
-32,Bang Yi Rue Intersection  on Phetkasem Road,2026-08-26 21:00:00,10.0,4.0,6.94,high,False,0.0,0,1
-1804,On Nut Road,2026-08-31 07:00:00,13.0,6.17,6.91,high,False,0.2,0,5
-239,Footbridge near Triamudomsuksa School on Phayathai Road,2026-08-28 17:00:00,9.0,3.17,6.74,high,False,0.1,0,6
-1408,Central barrier in front of Cyber World Tower on Thiam Ruam Mit Road,2026-08-27 17:00:00,12.33,7.33,6.74,high,False,0.7,0,6
-603,Silom-Naradhiwas Intersection,2026-08-28 21:00:00,10.0,5.0,6.74,high,False,0.0,0,1
-206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-28 16:00:00,6.5,3.2,6.68,high,False,0.6,0,6
-1028,Red Bridge Intersection,2026-08-26 08:00:00,9.5,5.5,6.48,high,False,0.2,0,6
-913,connect BMAcctv,2026-08-28 17:00:00,12.33,5.67,6.42,high,False,0.1,0,6
-170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-27 18:00:00,7.5,4.33,6.41,high,False,0.0,1,6
+556,Vajira Intersection,2026-08-28 14:00:00,8.83,2.67,9.98,high,True,2.6,0,6
+556,Vajira Intersection,2026-08-28 19:00:00,7.33,1.67,9.17,high,False,0.0,0,6
+556,Vajira Intersection,2026-08-28 16:00:00,9.83,4.5,8.63,high,False,0.1,0,6
+556,Vajira Intersection,2026-08-28 15:00:00,9.67,4.5,8.36,high,False,0.6,0,6
+170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-31 17:00:00,7.33,3.5,7.76,high,False,0.4,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 11:00:00,9.67,5.0,7.71,high,False,0.0,0,6
+239,Footbridge near Triamudomsuksa School on Phayathai Road,2026-08-28 17:00:00,9.0,3.17,7.38,high,False,0.0,0,6
+619,Pathum Wan  Intersection,2026-08-31 19:00:00,6.17,2.67,7.08,high,False,0.6,0,6
+913,connect BMAcctv,2026-08-28 17:00:00,12.33,5.67,6.96,high,False,0.0,0,6
+170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-27 18:00:00,7.67,4.33,6.74,high,False,0.0,1,6
+1408,Central barrier in front of Cyber World Tower on Thiam Ruam Mit Road,2026-08-27 17:00:00,12.33,7.33,6.74,high,False,0.0,0,6
+939,connect BMAcctv,2026-08-27 11:00:00,6.67,3.33,6.74,high,True,1.9,0,6
+206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-28 16:00:00,6.5,3.2,6.68,high,False,0.1,0,6
 196,Footbridge in front of Makro on Narathiwas Road,2026-08-26 09:00:00,5.33,2.17,6.41,high,False,0.0,0,6
-1362,Nakhon Chai Si Intersection,2026-08-28 06:00:00,9.0,5.05,6.39,high,True,2.8,0,6
-228,In front of Klang Hospital on Luang Road,2026-08-31 12:00:00,12.17,6.17,6.39,high,True,1.4,0,6
-1804,On Nut Road,2026-08-26 07:00:00,12.0,6.17,5.9,high,False,0.0,0,5
-215,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,2026-08-28 10:00:00,9.5,5.17,5.85,high,False,0.9,0,6
-70,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",2026-08-26 11:00:00,7.67,3.33,5.85,high,False,0.1,0,6
-595,Ban Khaek Juncion,2026-08-26 21:00:00,11.0,3.0,5.78,high,False,0.0,1,1
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 12:00:00,6.83,3.5,5.74,high,False,0.0,0,6
-1039,Near the police box on Rama 4 Road (Inbound),2026-08-27 14:00:00,7.5,4.0,5.67,high,False,0.4,0,6
-1039,Near the police box on Rama 4 Road (Inbound),2026-08-26 11:00:00,8.5,5.0,5.67,high,False,0.1,0,6
-1408,Central barrier in front of Cyber World Tower on Thiam Ruam Mit Road,2026-08-27 08:00:00,11.0,6.83,5.62,high,False,0.3,0,1
-546,Panichayakarn junction,2026-08-28 17:00:00,14.17,9.8,5.61,high,False,0.1,0,6
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 10:00:00,7.17,4.0,5.45,high,False,0.0,0,6
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-25 15:00:00,8.0,4.83,5.45,high,False,0.5,0,6
-112,near the police box on Thiam Ruam Mit Road,2026-08-27 08:00:00,18.0,13.67,5.4,high,False,0.3,0,1
-939,connect BMAcctv,2026-08-27 11:00:00,6.67,3.33,5.4,high,False,0.6,0,6
-179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-28 21:00:00,5.0,1.0,5.4,high,False,0.1,0,1
-1815,Rama 9 Intersection,2026-08-28 16:00:00,5.17,2.5,5.4,high,False,0.8,0,6
-178,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-28 17:00:00,13.8,7.83,5.37,high,False,0.1,0,5
-233,Opposite Chitralada Palace on Rama 5 Road,2026-08-28 18:00:00,6.5,2.33,5.19,high,False,0.0,0,6
-915,connect BMAcctv,2026-08-27 08:00:00,8.0,3.83,5.19,high,True,1.1,0,1
-603,Silom-Naradhiwas Intersection,2026-08-25 17:00:00,9.67,5.83,5.17,high,False,0.1,0,6
-215,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,2026-08-27 11:00:00,11.17,7.33,5.17,high,False,0.7,0,6
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-27 08:00:00,6.0,3.0,5.17,high,True,1.1,0,1
-556,Vajira Intersection,2026-08-28 18:00:00,6.0,2.33,5.12,high,False,0.0,0,6
-556,Vajira Intersection,2026-08-31 09:00:00,6.83,3.17,5.12,high,False,0.0,0,6
-224,Footbridge near The Criminal Court on  Ratchadaphisek Road,2026-08-31 19:00:00,11.17,5.5,5.1,high,False,0.9,0,6
-124,Central barrier near the police box on Ratchadaphisek Road,2026-08-26 06:00:00,18.83,12.58,5.06,high,False,0.0,0,6
-619,Pathum Wan  Intersection,2026-08-28 16:00:00,6.17,3.67,5.06,high,False,0.7,0,6
-194,Footbridge near Entrance to Soi Convent on  South Sathorn Road,2026-08-28 11:00:00,16.83,10.0,5.03,high,True,2.3,0,6
-370,Thewet Intersection,2026-08-26 07:00:00,5.6,3.12,5.02,high,False,0.0,0,5
-120,Ratchada-Sutthisan Intersection,2026-08-26 16:00:00,14.83,8.67,4.99,high,False,0.0,0,6
-206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-26 18:00:00,4.8,2.33,4.99,high,False,0.0,0,5
-88,Chan-Sathu Pradit Intersection Intersection,2026-08-27 17:00:00,9.5,5.5,4.98,high,False,0.9,0,6
+1362,Nakhon Chai Si Intersection,2026-08-28 06:00:00,8.83,5.05,6.12,high,True,1.6,0,6
+228,In front of Klang Hospital on Luang Road,2026-08-31 12:00:00,12.17,6.17,6.07,high,True,4.5,0,6
+939,connect BMAcctv,2026-08-31 07:00:00,5.2,2.2,6.07,high,False,0.3,0,5
+178,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-28 17:00:00,13.8,7.83,6.04,high,False,0.0,0,5
+556,Vajira Intersection,2026-08-28 18:00:00,6.0,2.33,5.94,high,False,0.0,0,6
+556,Vajira Intersection,2026-08-31 09:00:00,6.83,3.17,5.94,high,False,0.0,0,6
+215,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,2026-08-28 10:00:00,9.5,5.17,5.85,high,True,1.7,0,6
+70,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",2026-08-26 11:00:00,7.67,3.33,5.85,high,False,0.0,0,6
+1039,Near the police box on Rama 4 Road (Inbound),2026-08-27 14:00:00,7.5,4.0,5.67,high,False,0.2,0,6
+1039,Near the police box on Rama 4 Road (Inbound),2026-08-26 11:00:00,8.5,5.0,5.67,high,False,0.0,0,6
+1028,Red Bridge Intersection,2026-08-26 08:00:00,9.5,6.08,5.53,high,False,0.1,0,6
+194,Footbridge near Entrance to Soi Convent on  South Sathorn Road,2026-08-28 11:00:00,16.83,10.0,5.53,high,True,1.4,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 12:00:00,6.83,3.5,5.51,high,False,0.0,0,6
+556,Vajira Intersection,2026-08-30 15:00:00,8.33,5.0,5.4,high,True,2.5,0,6
+88,Chan-Sathu Pradit Intersection Intersection,2026-08-27 17:00:00,9.5,5.5,5.4,high,False,0.0,0,6
+1815,Rama 9 Intersection,2026-08-28 16:00:00,5.17,2.5,5.4,high,False,0.1,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 10:00:00,7.17,4.0,5.23,high,False,0.1,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-25 15:00:00,8.0,4.83,5.23,high,True,1.4,0,6
+546,Panichayakarn junction,2026-08-28 17:00:00,14.17,9.8,5.2,high,False,0.0,0,6
+88,Chan-Sathu Pradit Intersection Intersection,2026-08-25 18:00:00,7.67,3.83,5.17,high,False,0.0,0,6
+215,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,2026-08-27 11:00:00,11.17,7.33,5.17,high,True,2.7,0,6
+603,Silom-Naradhiwas Intersection,2026-08-25 17:00:00,9.67,5.83,5.17,high,False,0.0,0,6
+120,Ratchada-Sutthisan Intersection,2026-08-26 16:00:00,14.83,8.67,5.15,high,False,0.0,0,6
+224,Footbridge near The Criminal Court on  Ratchadaphisek Road,2026-08-31 19:00:00,11.17,5.5,5.1,high,False,0.5,0,6
+619,Pathum Wan  Intersection,2026-08-28 16:00:00,6.17,3.67,5.06,high,False,0.1,0,6
+370,Thewet Intersection,2026-08-26 07:00:00,5.6,3.12,5.02,high,False,0.2,0,5
+206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-26 18:00:00,4.8,2.33,4.99,high,False,0.2,0,5
+604,Silom-Naradhiwas Intersection,2026-08-26 09:00:00,18.33,12.5,4.97,high,False,0.0,0,6
 211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-27 19:00:00,9.67,6.0,4.95,high,False,0.0,0,6
-137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-26 18:00:00,11.33,6.5,4.89,high,False,0.1,0,6
-619,Pathum Wan  Intersection,2026-08-30 17:00:00,5.33,2.92,4.89,high,False,0.2,0,6
-1368,Lan Phra Rup Intersection,2026-08-28 18:00:00,11.0,5.0,4.86,high,False,0.0,0,6
-939,connect BMAcctv,2026-08-31 07:00:00,5.2,2.2,4.86,high,False,0.2,0,5
-604,Silom-Naradhiwas Intersection,2026-08-26 09:00:00,18.33,12.5,4.82,high,False,0.1,0,6
-1361,In front of The Bank of Thailand: BOT on Sam Sen Road,2026-08-25 13:00:00,8.83,4.67,4.82,high,False,0.0,0,6
-88,Chan-Sathu Pradit Intersection Intersection,2026-08-25 18:00:00,7.67,3.83,4.77,high,False,0.0,0,6
-225,Footbridge near The Criminal Court on  Ratchadaphisek Road,2026-08-31 09:00:00,10.33,6.33,4.76,high,False,0.0,0,6
-370,Thewet Intersection,2026-08-26 08:00:00,4.5,2.17,4.72,high,False,0.2,0,6
-1078,The flyover in front of Wat Suwan,2026-08-25 21:00:00,9.0,5.5,4.72,high,False,0.0,0,1
-576,Bang Lamphu Intersection,2026-08-26 21:00:00,4.0,0.5,4.72,high,False,0.0,0,1
-211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-26 19:00:00,9.5,6.0,4.72,high,False,0.6,0,6
-1063,Opposite Chitralada Palace,2026-08-28 14:00:00,6.33,2.83,4.72,high,True,1.2,0,6
-176,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-25 20:00:00,4.67,1.17,4.72,high,False,0.0,0,6
+124,Central barrier near the police box on Ratchadaphisek Road,2026-08-26 06:00:00,18.67,12.58,4.92,high,False,0.0,0,6
+137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-26 18:00:00,11.33,6.5,4.89,high,False,0.6,0,6
+619,Pathum Wan  Intersection,2026-08-30 17:00:00,5.33,2.92,4.89,high,False,0.4,0,6
+1361,In front of The Bank of Thailand: BOT on Sam Sen Road,2026-08-25 13:00:00,8.83,4.67,4.89,high,False,0.6,0,6
+1368,Lan Phra Rup Intersection,2026-08-28 18:00:00,11.0,5.0,4.86,high,False,0.1,0,6
+135,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,2026-08-26 12:00:00,11.67,8.67,4.86,high,False,0.0,0,6
+233,Opposite Chitralada Palace on Rama 5 Road,2026-08-28 18:00:00,6.5,2.33,4.82,high,False,0.1,0,6
+230,Entrance to Soi Ranong 2 on Rama 5 Road,2026-08-27 17:00:00,13.33,8.67,4.72,high,False,0.0,0,6
+211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-26 19:00:00,9.5,6.0,4.72,high,False,0.0,0,6
+1063,Opposite Chitralada Palace,2026-08-28 14:00:00,6.33,2.83,4.72,high,True,1.4,0,6
 619,Pathum Wan  Intersection,2026-08-25 20:00:00,5.33,3.0,4.72,high,False,0.0,0,6
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 19:00:00,4.4,1.67,4.71,high,False,0.4,0,5
-556,Vajira Intersection,2026-08-30 15:00:00,8.33,5.0,4.65,high,False,0.8,0,6
+176,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-25 20:00:00,4.67,1.17,4.72,high,False,0.0,0,6
+939,connect BMAcctv,2026-08-26 18:00:00,5.67,3.33,4.72,high,False,0.3,0,6
 224,Footbridge near The Criminal Court on  Ratchadaphisek Road,2026-08-28 19:00:00,10.67,5.5,4.65,high,False,0.0,0,6
-135,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,2026-08-26 12:00:00,11.5,8.67,4.59,high,False,0.0,0,6
-123,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 13:00:00,11.17,8.33,4.59,high,True,2.2,0,6
-1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-25 16:00:00,12.33,7.83,4.55,high,True,2.8,1,6
-619,Pathum Wan  Intersection,2026-08-30 18:00:00,6.5,4.25,4.55,high,False,0.4,0,6
-604,Silom-Naradhiwas Intersection,2026-08-26 08:00:00,19.0,13.5,4.54,high,False,0.2,0,6
-1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-31 08:00:00,12.33,9.0,4.5,high,False,0.3,0,6
-179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-25 16:00:00,7.83,4.5,4.5,high,True,2.7,0,6
-26,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),2026-08-26 21:00:00,9.0,4.0,4.5,high,False,0.0,0,1
-542,Chit Lom Intersection,2026-08-26 21:00:00,12.0,6.5,4.45,high,False,0.0,0,1
-230,Entrance to Soi Ranong 2 on Rama 5 Road,2026-08-27 17:00:00,13.33,8.83,4.44,high,False,0.5,0,6
+225,Footbridge near The Criminal Court on  Ratchadaphisek Road,2026-08-31 09:00:00,10.33,6.33,4.63,high,False,0.0,0,6
+82,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,2026-08-27 19:00:00,11.83,6.33,4.59,high,False,0.0,1,6
+82,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,2026-08-28 13:00:00,12.33,6.83,4.59,high,True,1.2,0,6
+82,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,2026-08-28 16:00:00,15.67,10.17,4.59,high,False,0.1,1,6
+599,Surasak Intersection,2026-08-28 15:00:00,16.5,10.83,4.59,high,False,0.7,0,6
+123,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 13:00:00,11.17,8.33,4.59,high,True,1.3,0,6
+1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-25 16:00:00,12.33,7.83,4.55,high,False,0.0,1,6
+619,Pathum Wan  Intersection,2026-08-30 18:00:00,6.5,4.25,4.55,high,False,0.2,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 19:00:00,4.4,1.67,4.51,high,False,0.0,0,5
+576,Bang Lamphu Intersection,2026-08-26 08:00:00,6.83,3.5,4.5,high,False,0.1,0,6
+179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-25 16:00:00,7.83,4.5,4.5,high,False,0.2,0,6
+177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-28 18:00:00,9.5,6.17,4.5,high,False,0.0,0,6
 630,Gesagomon Intersection,2026-08-28 09:00:00,10.67,7.4,4.41,high,False,0.0,0,6
-1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-31 19:00:00,10.67,6.33,4.38,high,False,0.9,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-27 15:00:00,7.5,5.33,4.38,high,False,0.2,0,6
+1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-31 19:00:00,10.67,6.33,4.38,high,False,0.5,0,6
 196,Footbridge in front of Makro on Narathiwas Road,2026-08-26 12:00:00,5.17,3.0,4.38,high,False,0.0,0,6
-1078,The flyover in front of Wat Suwan,2026-08-26 07:00:00,11.5,8.3,4.32,high,False,0.0,0,4
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 14:00:00,6.33,3.83,4.31,high,False,0.4,0,6
-599,Surasak Intersection,2026-08-28 15:00:00,16.67,10.83,4.29,high,True,1.4,0,6
-219,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,2026-08-27 08:00:00,15.0,10.5,4.29,high,False,0.3,0,1
-82,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,2026-08-28 13:00:00,12.33,6.83,4.28,high,False,0.7,0,6
-82,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,2026-08-28 16:00:00,15.67,10.17,4.28,high,False,0.8,1,6
-141,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,2026-08-27 08:00:00,10.0,6.83,4.27,high,False,0.3,0,1
-215,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,2026-08-27 17:00:00,11.0,7.83,4.27,high,False,0.7,0,6
-256,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,2026-08-27 08:00:00,19.0,12.67,4.27,high,False,0.3,0,1
-576,Bang Lamphu Intersection,2026-08-26 08:00:00,6.83,3.67,4.27,high,False,0.2,0,6
-630,Gesagomon Intersection,2026-08-26 17:00:00,12.5,9.33,4.27,high,False,0.0,0,6
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-27 15:00:00,7.5,5.33,4.38,high,False,0.4,0,6
+939,connect BMAcctv,2026-08-27 10:00:00,4.5,2.33,4.38,high,False,0.6,0,6
+604,Silom-Naradhiwas Intersection,2026-08-26 08:00:00,19.0,13.92,4.33,high,False,0.1,0,6
+135,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,2026-08-26 08:00:00,12.67,10.0,4.32,high,False,0.0,0,6
+194,Footbridge near Entrance to Soi Convent on  South Sathorn Road,2026-08-28 12:00:00,16.17,10.83,4.32,high,True,1.4,0,6
+215,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,2026-08-27 17:00:00,11.0,7.83,4.27,high,False,0.0,0,6
+630,Gesagomon Intersection,2026-08-26 17:00:00,12.5,9.33,4.27,high,False,0.3,0,6
+1078,The flyover in front of Wat Suwan,2026-08-26 07:00:00,11.5,8.4,4.18,high,False,0.2,0,4
 1039,Near the police box on Rama 4 Road (Inbound),2026-08-26 06:00:00,4.6,2.02,4.18,high,False,0.0,0,5
 1188,Ratchathewi Intersection,2026-08-26 12:00:00,14.5,9.33,4.18,high,False,0.0,0,6
-194,Footbridge near Entrance to Soi Convent on  South Sathorn Road,2026-08-27 08:00:00,16.0,10.33,4.17,high,True,1.1,2,1
-139,Footbridge in front of Horwang School on Phahon Yothin Road,2026-08-26 18:00:00,10.83,7.33,4.17,high,False,0.1,0,6
-277,Footbridge near Soi Rang Nam on Phayathai Road,2026-08-27 08:00:00,23.0,16.83,4.16,high,False,0.3,0,1
-118,Ratchada-Sutthisan Intersection,2026-08-31 10:00:00,13.67,7.5,4.16,high,False,0.0,0,6
-604,Silom-Naradhiwas Intersection,2026-08-25 21:00:00,19.0,14.0,4.13,high,False,0.0,0,1
-604,Silom-Naradhiwas Intersection,2026-08-28 21:00:00,19.0,14.0,4.13,high,False,0.0,0,1
-219,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,2026-08-26 09:00:00,11.67,7.33,4.13,high,False,0.0,0,6
-127,Near Soi Lat Phrao 30 on Lat Phrao Road,2026-08-25 08:00:00,7.33,4.33,4.12,high,False,0.0,0,6
-1028,Red Bridge Intersection,2026-08-28 17:00:00,10.0,7.5,4.05,high,False,0.1,0,6
-1804,On Nut Road,2026-08-27 08:00:00,14.0,10.0,4.05,high,False,0.3,0,1
+595,Ban Khaek Juncion,2026-08-27 18:00:00,14.0,8.83,4.18,high,False,0.0,0,6
+118,Ratchada-Sutthisan Intersection,2026-08-31 10:00:00,13.67,7.5,4.16,high,False,0.2,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-26 14:00:00,6.33,3.83,4.13,high,False,0.4,0,6
 212,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,2026-08-26 17:00:00,6.17,2.17,4.05,high,False,0.0,0,6
-569,Jor Por Ror  Intersection,2026-08-28 18:00:00,16.67,12.17,4.05,high,False,0.0,0,6
-170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-26 21:00:00,3.0,1.0,4.05,high,False,0.0,0,1
-576,Bang Lamphu Intersection,2026-08-26 19:00:00,4.67,1.67,4.05,high,False,0.4,0,6
-411,Phra Athit Road,2026-08-26 15:00:00,6.17,3.17,4.05,high,False,0.4,0,6
-250,Footbridge near Soi Phetchaburi 38 on Phetchaburi Road,2026-08-27 21:00:00,15.0,9.0,4.05,high,False,0.0,0,1
-1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-25 15:00:00,7.83,4.83,4.05,high,True,1.5,0,6
-1362,Nakhon Chai Si Intersection,2026-08-28 12:00:00,3.83,1.33,4.05,high,True,2.5,0,6
+1028,Red Bridge Intersection,2026-08-28 17:00:00,10.0,7.5,4.05,high,False,0.0,0,6
+569,Jor Por Ror  Intersection,2026-08-28 18:00:00,16.67,12.17,4.05,high,False,0.1,0,6
+411,Phra Athit Road,2026-08-26 15:00:00,6.17,3.17,4.05,high,False,0.0,0,6
+576,Bang Lamphu Intersection,2026-08-26 19:00:00,4.67,1.67,4.05,high,False,0.0,0,6
+1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-25 15:00:00,7.83,4.83,4.05,high,True,2.8,0,6
+412,Phra Athit Road,2026-08-27 09:00:00,5.83,3.83,4.05,high,False,0.1,0,6
 126,Near Soi Lat Phrao 30 on Lat Phrao Road,2026-08-28 18:00:00,6.83,3.83,4.05,high,False,0.0,2,6
 619,Pathum Wan  Intersection,2026-08-25 19:00:00,4.67,2.67,4.05,high,False,0.0,1,6
-1815,Rama 9 Intersection,2026-08-27 08:00:00,4.0,2.0,4.05,high,False,0.3,0,1
-82,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,2026-08-27 19:00:00,11.5,6.33,4.02,high,False,0.0,1,6
-233,Opposite Chitralada Palace on Rama 5 Road,2026-08-25 08:00:00,7.6,4.42,3.96,high,False,0.0,0,5
-194,Footbridge near Entrance to Soi Convent on  South Sathorn Road,2026-08-28 12:00:00,16.17,10.83,3.92,high,True,1.4,0,6
-124,Central barrier near the police box on Ratchadaphisek Road,2026-08-26 20:00:00,12.17,7.33,3.91,high,False,0.0,0,6
-11,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,2026-08-28 19:00:00,16.33,11.5,3.91,high,False,0.1,0,6
-1112,Sutthisan Intersection,2026-08-27 08:00:00,20.0,15.17,3.91,high,False,0.3,0,1
-363,Khatdusit Intersection,2026-08-27 08:00:00,12.0,8.67,3.91,high,False,0.3,15,1
-137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-27 10:00:00,9.83,6.0,3.88,high,False,0.1,0,6
+1362,Nakhon Chai Si Intersection,2026-08-28 12:00:00,3.83,1.33,4.05,high,True,2.1,0,6
+177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-27 20:00:00,7.83,4.83,4.05,high,False,0.0,0,6
+139,Footbridge in front of Horwang School on Phahon Yothin Road,2026-08-26 18:00:00,10.83,7.5,3.97,high,False,0.6,0,6
+1804,On Nut Road,2026-08-31 07:00:00,13.0,9.08,3.96,high,False,0.2,0,5
+11,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,2026-08-28 19:00:00,16.33,11.5,3.91,high,False,0.0,0,6
+124,Central barrier near the police box on Ratchadaphisek Road,2026-08-26 20:00:00,12.17,7.33,3.91,high,False,0.1,0,6
+556,Vajira Intersection,2026-08-30 14:00:00,8.17,5.75,3.91,high,False,0.8,0,6
+219,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,2026-08-26 09:00:00,11.67,7.33,3.9,high,False,0.0,0,6
 1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-28 18:00:00,13.0,9.17,3.88,high,False,0.0,0,6
-546,Panichayakarn junction,2026-08-28 18:00:00,9.5,6.5,3.85,high,False,0.0,0,6
-141,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,2026-08-27 19:00:00,9.33,6.5,3.82,high,False,0.0,0,6
+137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-27 10:00:00,9.83,6.0,3.88,high,False,0.1,0,6
+127,Near Soi Lat Phrao 30 on Lat Phrao Road,2026-08-25 08:00:00,7.33,4.75,3.87,high,False,0.0,0,6
 1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-25 18:00:00,7.17,4.33,3.82,high,False,0.0,0,6
+112,near the police box on Thiam Ruam Mit Road,2026-08-31 13:00:00,15.83,13.0,3.82,high,False,0.9,0,6
+1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-26 19:00:00,5.5,2.67,3.82,high,False,0.0,0,6
 411,Phra Athit Road,2026-08-26 14:00:00,6.17,3.33,3.82,high,False,0.4,0,6
-1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-26 19:00:00,5.5,2.67,3.82,high,False,0.6,0,6
-1195,Near the police box on Mahai Sawan Road (Inbound),2026-08-29 08:00:00,12.5,8.25,3.82,high,True,5.3,0,6
-1063,Opposite Chitralada Palace,2026-08-27 11:00:00,4.83,2.0,3.82,high,False,0.1,0,6
+1195,Near the police box on Mahai Sawan Road (Inbound),2026-08-29 08:00:00,12.5,8.25,3.82,high,True,1.6,0,6
+1063,Opposite Chitralada Palace,2026-08-27 11:00:00,4.83,2.0,3.82,high,True,1.4,0,6
 432,Pathum Wan  Intersection,2026-08-27 10:00:00,13.17,10.33,3.82,high,False,0.1,1,6
 70,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",2026-08-31 09:00:00,8.33,5.5,3.82,high,False,0.0,0,6
-70,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",2026-08-27 08:00:00,10.0,7.17,3.82,high,True,1.1,0,1
-939,connect BMAcctv,2026-08-26 18:00:00,5.67,3.33,3.78,high,False,0.0,0,6
-500,Pra Tu Num Intersection,2026-08-31 08:00:00,11.83,7.17,3.78,high,False,0.1,0,6
-1362,Nakhon Chai Si Intersection,2026-08-28 14:00:00,4.67,2.33,3.78,high,False,0.8,0,6
-26,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),2026-08-28 20:00:00,9.2,5.0,3.78,high,False,0.2,0,5
-26,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),2026-08-31 10:00:00,18.5,14.33,3.75,high,False,0.0,0,6
-595,Ban Khaek Juncion,2026-08-27 18:00:00,14.0,8.83,3.73,high,False,0.0,0,6
-1804,On Nut Road,2026-08-27 10:00:00,11.5,7.83,3.71,high,False,0.5,0,6
+915,connect BMAcctv,2026-08-27 18:00:00,9.0,6.17,3.82,high,False,0.0,0,6
+1362,Nakhon Chai Si Intersection,2026-08-28 14:00:00,4.67,2.33,3.78,high,True,2.6,0,6
+120,Ratchada-Sutthisan Intersection,2026-08-26 20:00:00,9.67,5.17,3.75,high,False,0.1,0,6
+1804,On Nut Road,2026-08-27 10:00:00,11.5,7.83,3.71,high,False,0.1,0,6
+170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-31 16:00:00,4.0,2.17,3.71,high,False,0.5,1,6
+118,Ratchada-Sutthisan Intersection,2026-08-31 13:00:00,12.33,6.83,3.71,high,True,1.3,0,6
+75,Under the overpass on Narathiwas Road,2026-08-27 12:00:00,16.67,13.0,3.71,high,True,3.2,0,6
+412,Phra Athit Road,2026-08-25 15:00:00,6.0,4.17,3.71,high,True,1.4,0,6
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 09:00:00,4.0,2.17,3.71,high,False,0.0,0,6
+619,Pathum Wan  Intersection,2026-08-28 18:00:00,4.67,2.83,3.71,high,False,0.1,2,6
+619,Pathum Wan  Intersection,2026-08-28 10:00:00,3.17,1.33,3.71,high,True,2.3,0,6
 137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-28 18:00:00,10.17,6.5,3.71,high,False,0.0,0,6
-1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-28 08:00:00,15.17,11.5,3.71,high,False,0.0,1,6
-170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-31 16:00:00,4.0,2.17,3.71,high,True,1.2,1,6
-170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-26 08:00:00,2.83,1.0,3.71,high,False,0.2,1,6
-118,Ratchada-Sutthisan Intersection,2026-08-31 13:00:00,12.33,6.83,3.71,high,True,2.2,0,6
-412,Phra Athit Road,2026-08-27 09:00:00,5.67,3.83,3.71,high,False,0.1,0,6
-256,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,2026-08-28 10:00:00,16.0,10.5,3.71,high,False,0.9,0,6
-412,Phra Athit Road,2026-08-25 15:00:00,6.0,4.17,3.71,high,False,0.5,0,6
-412,Phra Athit Road,2026-08-27 08:00:00,6.0,4.17,3.71,high,True,1.1,0,1
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 09:00:00,4.0,2.17,3.71,high,False,0.1,0,6
-619,Pathum Wan  Intersection,2026-08-28 18:00:00,4.67,2.83,3.71,high,False,0.0,2,6
-619,Pathum Wan  Intersection,2026-08-28 10:00:00,3.17,1.33,3.71,high,False,0.1,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-26 19:00:00,7.0,5.17,3.71,high,False,0.2,0,6
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-26 19:00:00,7.0,5.17,3.71,high,False,0.0,0,6
+178,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-26 20:00:00,5.5,1.83,3.71,high,False,0.0,0,6
+233,Opposite Chitralada Palace on Rama 5 Road,2026-08-25 08:00:00,7.6,4.42,3.68,high,False,0.0,0,5
 371,Thewet Intersection,2026-08-27 10:00:00,6.17,3.67,3.68,high,False,0.1,0,6
-177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-28 18:00:00,9.33,6.17,3.66,high,False,0.0,0,6
-32,Bang Yi Rue Intersection  on Phetkasem Road,2026-08-27 08:00:00,12.0,8.83,3.66,high,True,1.1,0,1
-120,Ratchada-Sutthisan Intersection,2026-08-26 20:00:00,9.67,5.17,3.64,high,False,0.0,0,6
-546,Panichayakarn junction,2026-08-26 18:00:00,9.33,6.5,3.64,high,False,0.1,0,6
-1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-28 15:00:00,7.5,4.83,3.6,high,True,1.6,0,6
+913,connect BMAcctv,2026-08-30 13:00:00,11.17,7.67,3.66,high,False,0.5,0,6
+26,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),2026-08-28 20:00:00,9.2,5.0,3.62,high,False,0.1,0,5
+1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-28 15:00:00,7.5,4.83,3.6,high,False,0.8,0,6
 576,Bang Lamphu Intersection,2026-08-26 16:00:00,8.0,5.33,3.6,high,False,0.0,0,6
-251,Footbridge near Dishongsaram Temple on Phetchaburi Road,2026-08-26 11:00:00,18.0,12.67,3.6,high,False,0.1,0,6
 301,Aoo Tong Nok Intersection,2026-08-26 12:00:00,5.17,2.5,3.6,high,False,0.0,0,6
-938,connect BMAcctv,2026-08-26 08:00:00,14.0,10.0,3.6,high,False,0.2,0,1
-251,Footbridge near Dishongsaram Temple on Phetchaburi Road,2026-08-31 16:00:00,14.17,8.83,3.6,high,True,1.0,0,6
-630,Gesagomon Intersection,2026-08-27 08:00:00,11.0,8.33,3.6,high,False,0.3,0,1
+251,Footbridge near Dishongsaram Temple on Phetchaburi Road,2026-08-26 11:00:00,18.0,12.67,3.6,high,False,0.0,0,6
 432,Pathum Wan  Intersection,2026-08-27 18:00:00,10.17,7.5,3.6,high,False,0.0,0,6
-179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-31 13:00:00,7.33,4.67,3.6,high,True,3.8,0,6
-176,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-31 19:00:00,5.17,2.5,3.6,high,False,0.9,0,6
-176,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-31 17:00:00,9.67,7.0,3.6,high,False,0.4,0,6
-277,Footbridge near Soi Rang Nam on Phayathai Road,2026-08-29 07:00:00,18.8,13.48,3.59,high,False,0.3,0,5
-136,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-26 18:00:00,12.17,7.33,3.56,high,False,0.1,0,6
-233,Opposite Chitralada Palace on Rama 5 Road,2026-08-31 07:00:00,11.6,8.75,3.55,high,False,0.2,0,5
-169,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,2026-08-25 10:00:00,12.5,9.0,3.54,high,False,0.1,0,6
-112,near the police box on Thiam Ruam Mit Road,2026-08-31 13:00:00,15.83,13.0,3.53,high,True,3.8,0,6
-915,connect BMAcctv,2026-08-27 18:00:00,9.0,6.17,3.53,high,False,0.0,0,6
-939,connect BMAcctv,2026-08-27 10:00:00,4.5,2.33,3.51,high,False,0.5,0,6
-1362,Nakhon Chai Si Intersection,2026-08-28 16:00:00,7.0,4.83,3.51,high,False,0.6,0,6
-1361,In front of The Bank of Thailand: BOT on Sam Sen Road,2026-08-26 06:00:00,6.8,3.77,3.51,high,False,0.0,0,5
-1188,Ratchathewi Intersection,2026-08-25 17:00:00,7.17,11.5,-3.51,low,False,0.0,0,6
-1362,Nakhon Chai Si Intersection,2026-08-27 15:00:00,2.0,4.17,-3.51,low,False,0.2,0,6
-124,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 19:00:00,4.0,8.33,-3.51,low,False,0.9,0,6
-1028,Red Bridge Intersection,2026-08-31 17:00:00,5.33,7.5,-3.51,low,False,0.5,0,6
-124,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 18:00:00,8.17,12.5,-3.51,low,False,0.3,0,6
-363,Khatdusit Intersection,2026-08-27 14:00:00,4.83,7.83,-3.52,low,False,0.2,0,6
-137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-31 18:00:00,3.0,6.5,-3.54,low,False,0.3,0,6
-604,Silom-Naradhiwas Intersection,2026-08-31 18:00:00,9.17,13.5,-3.58,low,False,0.3,2,6
+179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-31 13:00:00,7.33,4.67,3.6,high,False,0.9,0,6
+251,Footbridge near Dishongsaram Temple on Phetchaburi Road,2026-08-31 16:00:00,14.17,8.83,3.6,high,False,0.5,0,6
+176,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-31 19:00:00,5.17,2.5,3.6,high,False,0.5,0,6
+176,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-31 17:00:00,9.67,7.0,3.6,high,False,0.3,0,6
+32,Bang Yi Rue Intersection  on Phetkasem Road,2026-08-26 13:00:00,8.67,6.0,3.6,high,False,0.4,0,6
+277,Footbridge near Soi Rang Nam on Phayathai Road,2026-08-29 07:00:00,18.8,13.48,3.59,high,True,2.2,0,5
+239,Footbridge near Triamudomsuksa School on Phayathai Road,2026-08-28 14:00:00,5.67,2.83,3.58,high,True,1.4,0,6
+546,Panichayakarn junction,2026-08-28 18:00:00,9.5,6.5,3.57,high,False,0.1,0,6
+1361,In front of The Bank of Thailand: BOT on Sam Sen Road,2026-08-26 06:00:00,6.8,3.77,3.56,high,False,0.0,0,5
+136,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-26 18:00:00,12.17,7.33,3.56,high,False,0.6,0,6
+239,Footbridge near Triamudomsuksa School on Phayathai Road,2026-08-30 08:00:00,8.6,5.8,3.54,high,False,0.3,0,5
+169,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,2026-08-25 10:00:00,12.5,9.0,3.54,high,False,0.0,0,6
+178,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-28 10:00:00,12.5,9.0,3.54,high,True,1.7,0,6
+939,connect BMAcctv,2026-08-25 13:00:00,4.5,2.75,3.54,high,False,0.3,0,6
+135,Footbridge in front of Toyota Sure on  Ratchadaphisek Road,2026-08-28 17:00:00,12.67,10.5,3.51,high,False,0.0,0,6
+1362,Nakhon Chai Si Intersection,2026-08-28 16:00:00,7.0,4.83,3.51,high,False,0.1,0,6
+1188,Ratchathewi Intersection,2026-08-31 10:00:00,11.83,7.5,3.51,high,False,0.2,0,6
+595,Ban Khaek Juncion,2026-08-27 12:00:00,17.33,13.0,3.51,high,True,4.8,0,6
+1028,Red Bridge Intersection,2026-08-31 17:00:00,5.33,7.5,-3.51,low,False,0.4,0,6
+124,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 19:00:00,4.0,8.33,-3.51,low,False,0.5,0,6
+124,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 18:00:00,8.17,12.5,-3.51,low,False,0.9,0,6
+137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-31 08:00:00,6.33,9.83,-3.54,low,False,0.0,0,6
+137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-31 18:00:00,3.0,6.5,-3.54,low,False,0.9,0,6
+239,Footbridge near Triamudomsuksa School on Phayathai Road,2026-08-29 08:00:00,3.0,5.8,-3.54,low,True,1.6,0,6
+139,Footbridge in front of Horwang School on Phahon Yothin Road,2026-08-28 18:00:00,4.5,7.5,-3.57,low,False,0.0,0,6
 277,Footbridge near Soi Rang Nam on Phayathai Road,2026-08-30 07:00:00,8.17,13.48,-3.59,low,False,0.0,0,6
-332,Rat Cha Wat Intersection,2026-08-27 15:00:00,5.17,7.83,-3.6,low,False,0.2,0,6
+332,Rat Cha Wat Intersection,2026-08-27 15:00:00,5.17,7.83,-3.6,low,False,0.4,0,6
 630,Gesagomon Intersection,2026-08-27 18:00:00,5.17,7.83,-3.6,low,False,0.0,0,6
-529,Henri Dunant Intersection,2026-08-27 08:00:00,0.0,4.0,-3.6,low,False,0.2,0,1
-26,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),2026-08-31 21:00:00,0.0,4.0,-3.6,low,False,0.4,0,1
-26,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),2026-08-31 20:00:00,1.0,5.0,-3.6,low,False,0.7,1,6
-211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-27 09:00:00,3.83,6.5,-3.6,low,False,0.1,0,6
+211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-27 09:00:00,3.83,6.5,-3.6,low,False,0.2,0,6
 179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-26 17:00:00,2.17,4.83,-3.6,low,False,0.0,0,6
-256,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,2026-08-25 17:00:00,6.33,11.67,-3.6,low,False,0.2,0,6
-141,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,2026-08-27 16:00:00,4.83,7.5,-3.6,low,False,0.1,0,6
-332,Rat Cha Wat Intersection,2026-08-25 16:00:00,5.0,7.67,-3.6,low,True,1.5,0,6
-1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-31 17:00:00,9.5,14.83,-3.6,low,False,0.6,0,6
-1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-28 08:00:00,10.0,15.33,-3.6,low,False,0.0,0,6
-1076,Footbridge near Soi Thoet Thai 21 on Ratchaphruek Road,2026-08-31 18:00:00,5.83,9.4,-3.61,low,False,0.3,0,6
-595,Ban Khaek Juncion,2026-08-31 20:00:00,2.0,7.0,-3.61,low,False,0.6,0,6
+1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-31 17:00:00,9.5,14.83,-3.6,low,False,0.3,0,6
+332,Rat Cha Wat Intersection,2026-08-25 16:00:00,5.0,7.67,-3.6,low,False,0.0,0,6
+1076,Footbridge near Soi Thoet Thai 21 on Ratchaphruek Road,2026-08-31 18:00:00,5.83,9.4,-3.61,low,False,0.5,0,6
+82,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,2026-08-25 16:00:00,5.83,10.17,-3.62,low,False,0.2,0,6
 70,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",2026-08-26 06:00:00,2.0,4.68,-3.62,low,False,0.0,0,5
-546,Panichayakarn junction,2026-08-31 07:00:00,5.0,7.83,-3.64,low,False,0.2,0,5
-546,Panichayakarn junction,2026-08-26 16:00:00,6.5,9.33,-3.64,low,False,0.0,0,6
-1589,,2026-08-31 12:00:00,8.83,13.33,-3.64,low,True,1.4,0,6
-542,Chit Lom Intersection,2026-08-27 21:00:00,2.0,6.5,-3.64,low,False,0.0,0,1
+1188,Ratchathewi Intersection,2026-08-25 17:00:00,7.0,11.5,-3.64,low,False,0.0,0,6
+1589,,2026-08-31 12:00:00,8.83,13.33,-3.64,low,True,4.5,0,6
+599,Surasak Intersection,2026-08-31 16:00:00,8.5,13.0,-3.64,low,False,0.6,0,6
+1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-28 08:00:00,10.0,15.42,-3.65,low,False,0.1,0,6
+913,connect BMAcctv,2026-08-29 13:00:00,4.17,7.67,-3.66,low,True,2.8,0,6
+604,Silom-Naradhiwas Intersection,2026-08-31 18:00:00,9.17,13.5,-3.69,low,False,0.5,2,6
 542,Chit Lom Intersection,2026-08-25 07:00:00,4.83,9.4,-3.7,low,False,0.0,0,6
-206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-31 19:00:00,0.17,2.0,-3.71,low,False,0.3,0,6
-206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-28 19:00:00,0.17,2.0,-3.71,low,False,0.2,0,6
-256,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,2026-08-31 18:00:00,6.67,12.17,-3.71,low,False,0.3,0,6
-412,Phra Athit Road,2026-08-27 13:00:00,3.67,5.5,-3.71,low,True,4.8,0,6
-170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-25 17:00:00,1.83,3.67,-3.71,low,False,0.0,0,6
-212,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,2026-08-26 10:00:00,1.5,5.17,-3.71,low,False,0.0,0,6
-137,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,2026-08-31 08:00:00,6.33,10.0,-3.71,low,False,0.3,0,6
-556,Vajira Intersection,2026-08-27 08:00:00,1.0,3.67,-3.72,low,False,0.3,0,1
+1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-26 13:00:00,6.0,11.48,-3.7,low,False,0.4,0,6
+939,connect BMAcctv,2026-08-31 15:00:00,2.5,4.33,-3.71,low,False,0.8,0,6
+206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-28 19:00:00,0.17,2.0,-3.71,low,False,0.1,0,6
+206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-31 19:00:00,0.17,2.0,-3.71,low,False,0.8,0,6
+412,Phra Athit Road,2026-08-27 13:00:00,3.67,5.5,-3.71,low,False,0.4,0,6
+212,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,2026-08-26 10:00:00,1.5,5.17,-3.71,low,False,0.1,0,6
+36,Near the police box and BRT Ratchapruek Station on Ratchapruek Road,2026-08-25 17:00:00,9.0,14.0,-3.75,low,False,0.0,0,6
 139,Footbridge in front of Horwang School on Phahon Yothin Road,2026-08-28 19:00:00,1.67,4.83,-3.77,low,False,0.0,0,6
 139,Footbridge in front of Horwang School on Phahon Yothin Road,2026-08-27 15:00:00,7.33,10.5,-3.77,low,False,0.1,0,6
 18,Saphan Daeng Intersection,2026-08-28 18:00:00,3.6,7.33,-3.78,low,False,0.0,0,5
-169,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,2026-08-26 07:00:00,5.2,8.97,-3.81,low,False,0.0,0,5
-70,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",2026-08-31 20:00:00,0.0,2.83,-3.82,low,False,0.6,0,6
-1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-25 09:00:00,6.67,9.5,-3.82,low,False,0.0,0,6
-1195,Near the police box on Mahai Sawan Road (Inbound),2026-08-30 08:00:00,4.0,8.25,-3.82,low,False,0.0,0,5
-141,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,2026-08-28 18:00:00,7.83,10.67,-3.82,low,False,0.0,0,6
-576,Bang Lamphu Intersection,2026-08-25 09:00:00,2.67,5.5,-3.82,low,False,0.0,0,6
-1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-31 20:00:00,4.33,10.0,-3.82,low,False,0.6,0,6
-256,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,2026-08-25 11:00:00,6.67,12.33,-3.82,low,False,0.1,0,6
-432,Pathum Wan  Intersection,2026-08-28 15:00:00,9.0,11.83,-3.82,low,True,1.4,0,6
-432,Pathum Wan  Intersection,2026-08-27 14:00:00,9.17,12.0,-3.82,low,False,0.4,0,6
-1132,The flyover in front of Wat Suwan,2026-08-31 07:00:00,3.0,7.75,-3.84,low,False,0.2,0,5
-1804,On Nut Road,2026-08-28 08:00:00,6.17,10.0,-3.88,low,False,0.0,0,6
-569,Jor Por Ror  Intersection,2026-08-31 11:00:00,6.5,10.83,-3.9,low,False,0.0,0,6
-1188,Ratchathewi Intersection,2026-08-25 08:00:00,7.0,11.83,-3.91,low,False,0.0,0,6
-256,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,2026-08-31 08:00:00,6.83,12.67,-3.93,low,False,0.1,0,6
-125,Central barrier near the police box on Ratchadaphisek Road,2026-08-26 13:00:00,4.33,7.5,-4.0,low,False,0.0,0,6
-70,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",2026-08-28 08:00:00,4.17,7.17,-4.05,low,False,0.0,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 17:00:00,7.67,9.67,-4.05,low,False,0.7,0,6
-206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-31 17:00:00,3.33,5.33,-4.05,low,False,0.7,0,6
-619,Pathum Wan  Intersection,2026-08-25 16:00:00,1.67,3.67,-4.05,low,True,1.4,0,6
-569,Jor Por Ror  Intersection,2026-08-27 08:00:00,6.0,10.5,-4.05,low,True,1.1,1,1
+169,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,2026-08-26 07:00:00,5.2,8.97,-3.81,low,False,0.2,0,5
+177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-25 17:00:00,5.33,8.17,-3.82,low,False,0.0,0,6
+177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-31 20:00:00,2.0,4.83,-3.82,low,False,0.4,0,5
+70,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",2026-08-31 20:00:00,0.0,2.83,-3.82,low,False,0.4,0,6
+1195,Near the police box on Mahai Sawan Road (Inbound),2026-08-30 08:00:00,4.0,8.25,-3.82,low,False,0.3,0,5
+1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-25 09:00:00,6.67,9.5,-3.82,low,False,0.1,0,6
+576,Bang Lamphu Intersection,2026-08-25 09:00:00,2.67,5.5,-3.82,low,False,0.1,0,6
+1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-31 20:00:00,4.33,10.0,-3.82,low,False,0.4,0,6
+432,Pathum Wan  Intersection,2026-08-27 14:00:00,9.17,12.0,-3.82,low,False,0.2,0,6
+432,Pathum Wan  Intersection,2026-08-28 15:00:00,9.0,11.83,-3.82,low,False,0.7,0,6
+1132,The flyover in front of Wat Suwan,2026-08-31 07:00:00,3.0,7.75,-3.84,low,False,0.1,0,5
+569,Jor Por Ror  Intersection,2026-08-31 11:00:00,6.5,10.83,-3.9,low,True,1.4,0,6
+556,Vajira Intersection,2026-08-29 14:00:00,3.33,5.75,-3.91,low,True,3.2,0,6
+11,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,2026-08-31 18:00:00,11.17,16.0,-3.91,low,False,0.5,0,6
+1063,Opposite Chitralada Palace,2026-08-28 08:00:00,1.5,4.42,-3.93,low,False,0.1,0,6
+150,Footbridge near Samsenwittayalai School on Rama 6 Road,2026-08-26 16:00:00,8.17,13.5,-4.0,low,False,0.0,0,6
+939,connect BMAcctv,2026-08-27 16:00:00,2.0,4.0,-4.05,low,False,0.5,0,6
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 17:00:00,7.67,9.67,-4.05,low,False,0.3,0,6
+206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-31 17:00:00,3.33,5.33,-4.05,low,False,0.3,0,6
+595,Ban Khaek Juncion,2026-08-31 20:00:00,2.0,7.0,-4.05,low,False,0.4,0,6
+619,Pathum Wan  Intersection,2026-08-25 16:00:00,1.67,3.67,-4.05,low,False,0.1,0,6
 211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-27 18:00:00,6.0,9.0,-4.05,low,False,0.0,0,6
-215,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,2026-08-31 21:00:00,0.0,3.0,-4.05,low,False,0.4,0,1
-179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-31 08:00:00,3.0,6.0,-4.05,low,False,0.1,0,6
+556,Vajira Intersection,2026-08-25 15:00:00,2.0,4.5,-4.05,low,True,1.5,0,6
 118,Ratchada-Sutthisan Intersection,2026-08-25 17:00:00,4.0,10.0,-4.05,low,False,0.0,0,6
-412,Phra Athit Road,2026-08-27 14:00:00,3.17,5.17,-4.05,low,False,0.4,0,6
-1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-31 20:00:00,1.5,5.5,-4.05,low,False,0.5,0,6
-11,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,2026-08-31 18:00:00,11.0,16.0,-4.05,low,False,0.3,0,6
-1028,Red Bridge Intersection,2026-08-27 08:00:00,3.0,5.5,-4.05,low,False,0.3,0,1
-179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-31 17:00:00,1.8,4.83,-4.09,low,False,0.5,0,5
+412,Phra Athit Road,2026-08-27 14:00:00,3.17,5.17,-4.05,low,False,0.2,0,6
+233,Opposite Chitralada Palace on Rama 5 Road,2026-08-31 17:00:00,2.67,6.17,-4.05,low,False,0.3,0,6
+1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-31 20:00:00,1.5,5.5,-4.05,low,False,0.4,0,6
+179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-31 17:00:00,1.8,4.83,-4.09,low,False,0.3,0,5
 1112,Sutthisan Intersection,2026-08-25 07:00:00,9.8,14.9,-4.13,low,False,0.0,0,5
-112,near the police box on Thiam Ruam Mit Road,2026-08-28 17:00:00,11.17,14.5,-4.15,low,False,0.1,0,6
-139,Footbridge in front of Horwang School on Phahon Yothin Road,2026-08-25 09:00:00,8.0,11.5,-4.17,low,False,0.0,0,6
-1195,Near the police box on Mahai Sawan Road (Inbound),2026-08-28 09:00:00,9.83,14.5,-4.2,low,False,0.1,0,6
-913,connect BMAcctv,2026-08-27 13:00:00,4.17,8.6,-4.27,low,True,4.8,0,6
-301,Aoo Tong Nok Intersection,2026-08-26 15:00:00,5.17,8.33,-4.27,low,False,0.4,0,6
-1078,The flyover in front of Wat Suwan,2026-08-31 17:00:00,7.33,10.5,-4.27,low,False,0.6,0,6
+139,Footbridge in front of Horwang School on Phahon Yothin Road,2026-08-25 09:00:00,8.0,11.5,-4.17,low,False,0.1,0,6
+546,Panichayakarn junction,2026-08-25 16:00:00,5.83,9.33,-4.17,low,False,0.1,0,6
+1195,Near the police box on Mahai Sawan Road (Inbound),2026-08-28 09:00:00,9.83,14.5,-4.2,low,False,0.5,0,6
+572,Jor Por Ror  Intersection,2026-08-26 10:00:00,4.33,8.0,-4.24,low,False,0.0,0,6
 1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-25 12:00:00,4.33,7.5,-4.27,low,False,0.0,1,6
+125,Central barrier near the police box on Ratchadaphisek Road,2026-08-26 13:00:00,4.33,7.5,-4.27,low,True,1.2,0,6
 630,Gesagomon Intersection,2026-08-25 17:00:00,6.17,9.33,-4.27,low,False,0.0,0,6
-630,Gesagomon Intersection,2026-08-31 17:00:00,6.17,9.33,-4.27,low,False,0.5,0,6
-230,Entrance to Soi Ranong 2 on Rama 5 Road,2026-08-27 08:00:00,0.0,4.33,-4.28,low,False,0.3,0,1
-1112,Sutthisan Intersection,2026-08-28 08:00:00,9.83,15.17,-4.32,low,False,0.0,0,6
-1188,Ratchathewi Intersection,2026-08-28 08:00:00,6.5,11.83,-4.32,low,False,0.0,0,6
-150,Footbridge near Samsenwittayalai School on Rama 6 Road,2026-08-26 16:00:00,8.17,13.5,-4.32,low,False,0.0,0,6
-88,Chan-Sathu Pradit Intersection Intersection,2026-08-27 13:00:00,2.83,6.33,-4.36,low,True,4.8,0,6
-233,Opposite Chitralada Palace on Rama 5 Road,2026-08-31 17:00:00,2.67,6.17,-4.36,low,False,0.6,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 16:00:00,6.5,8.67,-4.38,low,True,1.0,0,6
+301,Aoo Tong Nok Intersection,2026-08-26 15:00:00,5.17,8.33,-4.27,low,False,0.0,0,6
+1804,On Nut Road,2026-08-28 07:00:00,4.8,9.08,-4.33,low,False,0.0,0,5
 196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 18:00:00,5.67,7.83,-4.38,low,False,0.3,0,6
-412,Phra Athit Road,2026-08-31 14:00:00,3.0,5.17,-4.38,low,True,2.3,0,6
-1076,Footbridge near Soi Thoet Thai 21 on Ratchaphruek Road,2026-08-31 16:00:00,4.0,8.33,-4.38,low,True,1.1,1,6
-206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-31 07:00:00,0.6,2.8,-4.45,low,False,0.2,0,5
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 16:00:00,6.5,8.67,-4.38,low,False,0.7,0,6
+1076,Footbridge near Soi Thoet Thai 21 on Ratchaphruek Road,2026-08-31 16:00:00,4.0,8.33,-4.38,low,False,0.6,1,6
+412,Phra Athit Road,2026-08-31 14:00:00,3.0,5.17,-4.38,low,True,1.9,0,6
+206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,2026-08-31 07:00:00,0.6,2.8,-4.45,low,False,0.1,0,5
+913,connect BMAcctv,2026-08-27 13:00:00,4.33,8.6,-4.46,low,False,0.4,0,6
 176,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-27 18:00:00,4.5,7.83,-4.5,low,False,0.0,0,6
-1063,Opposite Chitralada Palace,2026-08-28 08:00:00,1.5,4.83,-4.5,low,False,0.0,0,6
-178,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-31 18:00:00,2.83,7.83,-4.5,low,False,0.3,0,6
-1078,The flyover in front of Wat Suwan,2026-08-31 19:00:00,1.17,4.5,-4.5,low,False,0.5,0,6
-141,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,2026-08-31 20:00:00,1.33,4.67,-4.5,low,False,0.5,0,6
-546,Panichayakarn junction,2026-08-25 16:00:00,5.83,9.33,-4.5,low,True,1.4,0,6
-619,Pathum Wan  Intersection,2026-08-29 18:00:00,2.0,4.25,-4.55,low,True,1.1,0,6
-169,Footbridge in front of Wat Sao  Hin  Near Soi Wong Sawang 3 on Wong Sawang Road,2026-08-27 08:00:00,2.0,6.5,-4.55,low,False,0.3,0,1
+1078,The flyover in front of Wat Suwan,2026-08-31 19:00:00,1.17,4.5,-4.5,low,False,0.6,0,6
+1078,The flyover in front of Wat Suwan,2026-08-31 17:00:00,7.33,10.67,-4.5,low,False,0.3,0,6
+112,near the police box on Thiam Ruam Mit Road,2026-08-28 17:00:00,11.17,14.5,-4.5,low,False,0.0,0,6
+630,Gesagomon Intersection,2026-08-31 17:00:00,6.0,9.33,-4.5,low,False,0.4,0,6
+619,Pathum Wan  Intersection,2026-08-29 18:00:00,2.0,4.25,-4.55,low,False,0.5,0,6
 123,Central barrier near the police box on Ratchadaphisek Road,2026-08-26 09:00:00,6.33,9.17,-4.59,low,False,0.0,0,6
-1039,Near the police box on Rama 4 Road (Inbound),2026-08-27 17:00:00,5.33,8.17,-4.59,low,False,0.9,0,6
-123,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 19:00:00,4.17,7.0,-4.59,low,False,0.9,0,6
+1039,Near the police box on Rama 4 Road (Inbound),2026-08-27 17:00:00,5.33,8.17,-4.59,low,False,0.0,0,6
+123,Central barrier near the police box on Ratchadaphisek Road,2026-08-31 19:00:00,4.17,7.0,-4.59,low,False,0.5,0,6
 1028,Red Bridge Intersection,2026-08-25 17:00:00,4.67,7.5,-4.59,low,False,0.0,0,6
-1028,Red Bridge Intersection,2026-08-27 16:00:00,4.67,7.5,-4.59,low,False,0.4,0,6
-1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-28 13:00:00,4.33,11.17,-4.61,low,True,1.4,1,3
-556,Vajira Intersection,2026-08-29 15:00:00,1.67,5.0,-4.65,low,True,3.2,0,6
-1112,Sutthisan Intersection,2026-08-25 08:00:00,9.33,15.17,-4.72,low,False,0.0,0,6
+1028,Red Bridge Intersection,2026-08-27 16:00:00,4.67,7.5,-4.59,low,False,0.5,0,6
+11,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,2026-08-31 11:00:00,12.83,18.5,-4.59,low,False,0.7,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-31 17:00:00,1.0,3.83,-4.68,low,False,0.3,0,6
 196,Footbridge in front of Makro on Narathiwas Road,2026-08-25 10:00:00,1.5,3.83,-4.72,low,False,0.1,0,6
+88,Chan-Sathu Pradit Intersection Intersection,2026-08-27 13:00:00,2.83,6.33,-4.72,low,False,0.4,0,6
 170,Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road,2026-08-28 18:00:00,2.0,4.33,-4.72,low,False,0.0,0,6
-1078,The flyover in front of Wat Suwan,2026-08-27 21:00:00,2.0,5.5,-4.72,low,False,0.0,0,1
-412,Phra Athit Road,2026-08-31 12:00:00,2.67,5.0,-4.72,low,True,1.4,0,6
-11,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,2026-08-31 11:00:00,12.83,18.67,-4.72,low,False,0.1,0,6
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-31 17:00:00,1.0,3.83,-4.88,low,False,0.6,0,6
-556,Vajira Intersection,2026-08-25 17:00:00,4.33,7.83,-4.88,low,False,0.0,0,6
-619,Pathum Wan  Intersection,2026-08-29 17:00:00,0.5,2.92,-4.89,low,False,0.7,1,6
-432,Pathum Wan  Intersection,2026-08-25 10:00:00,6.67,10.33,-4.95,low,False,0.1,0,6
-1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-27 08:00:00,8.0,15.33,-4.95,low,True,1.1,0,1
-572,Jor Por Ror  Intersection,2026-08-26 10:00:00,4.33,8.0,-4.95,low,False,0.0,0,6
-211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-28 18:00:00,5.33,9.0,-4.95,low,False,0.0,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 10:00:00,1.33,3.83,-5.06,low,False,0.0,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-27 18:00:00,5.33,7.83,-5.06,low,False,0.1,0,6
-1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-31 19:00:00,4.33,11.83,-5.06,low,False,0.5,0,6
-1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-31 13:00:00,4.4,8.17,-5.08,low,True,2.2,0,5
+412,Phra Athit Road,2026-08-31 12:00:00,2.67,5.0,-4.72,low,True,4.5,0,6
+619,Pathum Wan  Intersection,2026-08-29 17:00:00,0.5,2.92,-4.89,low,True,1.1,1,6
+432,Pathum Wan  Intersection,2026-08-25 10:00:00,6.67,10.33,-4.95,low,False,0.0,0,6
+211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-28 18:00:00,5.33,9.0,-4.95,low,False,0.1,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-27 11:00:00,2.0,5.0,-4.96,low,True,1.4,0,6
+178,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,2026-08-31 18:00:00,2.83,7.83,-5.06,low,False,0.5,0,6
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 10:00:00,1.33,3.83,-5.06,low,False,0.1,0,6
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-27 18:00:00,5.33,7.83,-5.06,low,False,0.0,0,6
+1103,17/5000 Ratchada-Ratchaphruek Intersection,2026-08-31 19:00:00,4.33,11.83,-5.06,low,False,0.6,0,6
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-31 18:00:00,0.33,3.4,-5.07,low,False,0.5,0,6
+1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,2026-08-31 13:00:00,4.4,8.17,-5.08,low,True,1.3,0,5
 1362,Nakhon Chai Si Intersection,2026-08-25 17:00:00,1.83,5.0,-5.13,low,False,0.0,0,6
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-27 11:00:00,2.0,5.0,-5.17,low,False,0.1,0,6
-11,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,2026-08-31 20:00:00,1.83,8.33,-5.26,low,False,0.6,0,6
-414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),2026-08-31 18:00:00,0.33,3.4,-5.28,low,False,0.3,0,6
-228,In front of Klang Hospital on Luang Road,2026-08-27 21:00:00,0.0,5.0,-5.32,low,False,0.0,0,1
-1408,Central barrier in front of Cyber World Tower on Thiam Ruam Mit Road,2026-08-27 13:00:00,3.83,7.83,-5.4,low,True,4.3,0,6
-432,Pathum Wan  Intersection,2026-08-27 08:00:00,6.0,10.0,-5.4,low,True,1.1,0,1
-603,Silom-Naradhiwas Intersection,2026-08-26 21:00:00,1.0,5.0,-5.4,low,False,0.0,0,1
-603,Silom-Naradhiwas Intersection,2026-08-27 08:00:00,2.0,6.0,-5.4,low,True,1.1,0,1
-18,Saphan Daeng Intersection,2026-08-27 15:00:00,6.0,11.5,-5.56,low,False,0.2,0,6
-177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-31 19:00:00,3.33,8.17,-5.59,low,False,0.9,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 19:00:00,2.33,5.17,-5.73,low,False,0.3,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-27 08:00:00,1.0,3.83,-5.73,low,False,0.5,0,1
-127,Near Soi Lat Phrao 30 on Lat Phrao Road,2026-08-27 08:00:00,0.0,4.33,-5.94,low,False,0.3,0,1
-277,Footbridge near Soi Rang Nam on Phayathai Road,2026-08-25 21:00:00,3.0,12.0,-6.07,low,False,0.0,0,1
-412,Phra Athit Road,2026-08-25 17:00:00,0.33,3.33,-6.07,low,False,0.1,0,6
-395,Sao Chingcha Intersection,2026-08-28 08:00:00,2.0,9.2,-6.2,low,False,0.0,1,1
-1804,On Nut Road,2026-08-27 07:00:00,0.0,6.17,-6.24,low,False,0.0,0,1
-1078,The flyover in front of Wat Suwan,2026-08-31 18:00:00,2.5,7.17,-6.3,low,False,0.3,0,6
-196,Footbridge in front of Makro on Narathiwas Road,2026-08-27 16:00:00,5.5,8.67,-6.41,low,False,0.4,0,6
-432,Pathum Wan  Intersection,2026-08-31 21:00:00,1.0,6.0,-6.74,low,False,0.4,0,1
-1070,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,2026-08-27 08:00:00,4.0,11.5,-7.59,low,False,0.3,0,1
-1804,On Nut Road,2026-08-27 06:00:00,0.0,8.33,-8.43,low,False,0.0,0,1
-211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-31 20:00:00,2.5,8.83,-8.54,low,False,0.6,0,6
-432,Pathum Wan  Intersection,2026-08-27 06:00:00,0.0,8.8,-11.87,low,False,0.1,0,1
+11,Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road,2026-08-31 20:00:00,1.83,8.33,-5.26,low,False,0.4,0,6
+1408,Central barrier in front of Cyber World Tower on Thiam Ruam Mit Road,2026-08-27 13:00:00,3.83,7.83,-5.4,low,False,0.3,0,6
+556,Vajira Intersection,2026-08-29 15:00:00,1.67,5.0,-5.4,low,True,2.1,0,6
+18,Saphan Daeng Intersection,2026-08-27 15:00:00,6.0,11.5,-5.56,low,False,0.4,0,6
+556,Vajira Intersection,2026-08-25 17:00:00,4.33,7.83,-5.67,low,False,0.0,0,6
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-31 19:00:00,2.33,5.17,-5.73,low,False,0.8,0,6
+412,Phra Athit Road,2026-08-25 17:00:00,0.33,3.33,-6.07,low,False,0.0,0,6
+1078,The flyover in front of Wat Suwan,2026-08-31 18:00:00,2.5,7.17,-6.3,low,False,0.5,0,6
+196,Footbridge in front of Makro on Narathiwas Road,2026-08-27 16:00:00,5.5,8.67,-6.41,low,False,0.5,0,6
+177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,2026-08-31 19:00:00,3.33,8.17,-6.52,low,False,0.5,0,6
+211,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,2026-08-31 20:00:00,2.5,8.83,-8.54,low,False,0.4,0,6

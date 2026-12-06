@@ -3,13 +3,16 @@
     python src/scrape/osm.py
 
 -> data/external/osm_raw.json            raw Overpass response (cached; delete to refetch)
+-> data/external/osm_districts_raw.json  raw Nominatim addresses per camera (cached)
 -> data/external/osm_camera_context.csv
-   camera_id, road_class, road_name, max_lanes, oneway,
+   camera_id, district, road_class, road_name, max_lanes, oneway,
    n_school, n_mall, n_market, n_hospital, n_rail_station, n_bus_stop  (within 500 m)
 
 ONE query for the bounding box of all cameras, then distances are computed locally.
 (100 per-camera queries kept failing: the public Overpass servers are overloaded.)
 Explains WHY cameras differ, which feeds the camera clustering in the analysis.
+District comes from Nominatim reverse geocoding (OSM admin boundaries), one request
+per camera at 1 req/s, as the Nominatim usage policy asks.
 """
 import json
 import re
@@ -23,6 +26,8 @@ MIRRORS = ["https://overpass-api.de/api/interpreter",
            "https://overpass.kumi.systems/api/interpreter",
            "https://overpass.private.coffee/api/interpreter"]
 RAW = EXT / "osm_raw.json"
+NOMINATIM = "https://nominatim.openstreetmap.org/reverse"
+DISTRICT_RAW = EXT / "osm_districts_raw.json"
 ROAD_RADIUS, POI_RADIUS = 100, 500  # metres
 ROAD_RANK = ["motorway", "trunk", "primary", "secondary", "tertiary", "unclassified", "residential"]
 POIS = {  # column -> (tag, regex)
@@ -59,6 +64,25 @@ def fetch(q: str) -> list:
     raise RuntimeError("all Overpass mirrors failed — try again later")
 
 
+def fetch_districts(cams: pd.DataFrame) -> dict[str, str]:
+    """camera_id -> Bangkok district (khet) name without the "เขต" prefix."""
+    addr = json.loads(DISTRICT_RAW.read_text(encoding="utf-8")) if DISTRICT_RAW.exists() else {}
+    todo = [c for c in cams.itertuples() if str(c.camera_id) not in addr]
+    for i, c in enumerate(todo, 1):
+        r = get_json(NOMINATIM, {"lat": c.latitude, "lon": c.longitude, "format": "jsonv2",
+                                 "zoom": 14, "accept-language": "th"}, pause=1.1)
+        addr[str(c.camera_id)] = r.get("address", {})
+        if i % 20 == 0 or i == len(todo):
+            print(f"  nominatim {i}/{len(todo)}")
+            EXT.mkdir(parents=True, exist_ok=True)
+            DISTRICT_RAW.write_text(json.dumps(addr, ensure_ascii=False), encoding="utf-8")
+    out = {k: a.get("suburb", "").removeprefix("เขต").strip() or None for k, a in addr.items()}
+    missing = [k for k, v in out.items() if v is None]
+    if missing:
+        raise RuntimeError(f"no district for cameras {missing}: check {DISTRICT_RAW.name}")
+    return out
+
+
 def metres(lat0, lon0, lat, lon):
     """Equirectangular distance in metres; plenty accurate at city scale."""
     k = 111_320
@@ -68,6 +92,7 @@ def metres(lat0, lon0, lat, lon):
 def main():
     cams = cameras()
     elements = fetch(build_query(cams))
+    districts = fetch_districts(cams)
 
     roads, pois = [], []
     for e in elements:
@@ -85,7 +110,7 @@ def main():
 
     rows = []
     for c in cams.itertuples():
-        row = {"camera_id": c.camera_id}
+        row = {"camera_id": c.camera_id, "district": districts[str(c.camera_id)]}
         near = [t for t, g in roads
                 if metres(c.latitude, c.longitude, g[:, 0], g[:, 1]).min() <= ROAD_RADIUS]
         if near:
@@ -99,7 +124,7 @@ def main():
             row[col] = int(((pois.col == col).values & (d <= POI_RADIUS)).sum())
         rows.append(row)
 
-    cols = ["camera_id", "road_class", "road_name", "max_lanes", "oneway", *POIS]
+    cols = ["camera_id", "district", "road_class", "road_name", "max_lanes", "oneway", *POIS]
     df = pd.DataFrame(rows).reindex(columns=cols)
     save(df, "osm_camera_context.csv")
     print(df.road_class.value_counts(dropna=False).to_string())

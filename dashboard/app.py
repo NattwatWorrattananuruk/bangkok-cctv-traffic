@@ -269,7 +269,8 @@ with tab_wx:
     v["label"] = v.term + " · " + v["sample"]
     st.subheader("Does rain or the weekend change traffic?")
     st.caption("Fixed-effects regression: vehicles ~ rain + weekend + camera + hour, standard errors "
-               "clustered by camera. Rain = ERA5 precipitation ≥ 1 mm/h.")
+               "clustered by camera and hour; weekend p from a day-level permutation test (p_day_perm). "
+               "Rain = ERA5 precipitation ≥ 1 mm/h, matched to the hour the frames were taken.")
     l, r = st.columns([1.3, 1])
     fig = go.Figure(go.Scatter(x=v.coef, y=v.label, mode="markers",
                                marker=dict(size=11, color=PAL[0]),
@@ -319,7 +320,7 @@ with tab_anom:
     an = pd.read_csv(TAB / "anomalies.csv", dtype={"camera_id": str}, parse_dates=["hour_ts"])
     stats = table("anomaly_vs_traffy_rain")
     st.caption("A camera-hour is anomalous when its count is more than 3.5 robust z-scores away from that "
-               "camera's median for the same hour and day type (weekday/weekend).")
+               "camera's median for the same hour and day type (weekday/weekend). Hours with < 4 frames are skipped.")
     k = st.columns(3)
     for col, (_, s) in zip(k, stats.iterrows()):
         col.metric(f"{s.anomaly} hours", f"{int(s.hours):,}",

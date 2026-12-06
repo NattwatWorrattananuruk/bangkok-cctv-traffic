@@ -1,9 +1,9 @@
-sample,outcome,term,coef,ci_low,ci_high,p,pct_of_mean,n
-all hours,vehicles,rain,-0.0794,-0.1624,0.0037,0.0612,-1.1652,10584
-all hours,vehicles,weekend,-1.3785,-1.5546,-1.2024,0.0,-20.2381,10584
-all hours,congestion,rain,0.0002,-0.0021,0.0024,0.8797,0.1789,10584
-all hours,congestion,weekend,-0.0219,-0.0257,-0.0181,0.0,-22.7015,10584
-daytime only,vehicles,rain,-0.0543,-0.141,0.0324,0.2194,-0.7293,8149
-daytime only,vehicles,weekend,-1.4552,-1.6398,-1.2705,0.0,-19.5363,8149
-daytime only,congestion,rain,0.0006,-0.0017,0.0029,0.5815,0.6411,8149
-daytime only,congestion,weekend,-0.0231,-0.0274,-0.0189,0.0,-22.9816,8149
+sample,outcome,term,coef,ci_low,ci_high,p,pct_of_mean,n,p_day_perm
+all hours,vehicles,rain,-0.1474,-0.4314,0.1367,0.3092,-2.1636,10584,
+all hours,vehicles,weekend,-1.3732,-1.7286,-1.0179,0.0,-20.1625,10584,0.0476
+all hours,congestion,rain,-0.0007,-0.0048,0.0033,0.7252,-0.7576,10584,
+all hours,congestion,weekend,-0.0218,-0.0274,-0.0163,0.0,-22.6364,10584,0.0476
+daytime only,vehicles,rain,-0.1396,-0.4351,0.1559,0.3546,-1.8739,8149,
+daytime only,vehicles,weekend,-1.4476,-1.8599,-1.0354,0.0,-19.4381,8149,0.0476
+daytime only,congestion,rain,-0.0007,-0.0049,0.0035,0.7461,-0.6903,8149,
+daytime only,congestion,weekend,-0.0231,-0.0294,-0.0167,0.0,-22.9125,8149,0.0476
